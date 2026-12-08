@@ -1,109 +1,109 @@
 [
   {
     "full_name": "storytold/lightcraft",
-    "stargazers_count": 16706,
-    "open_issues_count": 1970,
-    "forks_count": 6276
+    "stargazers_count": 16822,
+    "open_issues_count": 1853,
+    "forks_count": 6305
   },
   {
     "full_name": "storytold/photocraft",
-    "stargazers_count": 82944,
-    "open_issues_count": 7189,
-    "forks_count": 14531
+    "stargazers_count": 83653,
+    "open_issues_count": 7483,
+    "forks_count": 14619
   },
   {
     "full_name": "vshvedov/rhun",
-    "stargazers_count": 208,
-    "open_issues_count": 34,
-    "forks_count": 25
+    "stargazers_count": 211,
+    "open_issues_count": 35,
+    "forks_count": 26
   },
   {
     "full_name": "cdleon/awesome-terminals",
-    "stargazers_count": 3070,
-    "open_issues_count": 77,
-    "forks_count": 239
+    "stargazers_count": 3074,
+    "open_issues_count": 83,
+    "forks_count": 245
   },
   {
     "full_name": "open-jarvis/OpenJarvis",
-    "stargazers_count": 20116,
-    "open_issues_count": 118,
-    "forks_count": 4937
+    "stargazers_count": 20821,
+    "open_issues_count": 123,
+    "forks_count": 5128
   },
   {
     "full_name": "catppuccin/tmux",
     "stargazers_count": 3226,
     "open_issues_count": 44,
-    "forks_count": 837
+    "forks_count": 836
   },
   {
     "full_name": "catppuccin/nvim",
-    "stargazers_count": 7676,
+    "stargazers_count": 7681,
     "open_issues_count": 12,
     "forks_count": 340
   },
   {
     "full_name": "catppuccin/catppuccin",
-    "stargazers_count": 19993,
+    "stargazers_count": 19999,
     "open_issues_count": 141,
-    "forks_count": 360
+    "forks_count": 361
   },
   {
     "full_name": "Unipisa/Simu5G",
-    "stargazers_count": 240,
-    "open_issues_count": 18,
-    "forks_count": 123
+    "stargazers_count": 241,
+    "open_issues_count": 24,
+    "forks_count": 124
   },
   {
     "full_name": "alam00000/bentopdf",
-    "stargazers_count": 16611,
-    "open_issues_count": 190,
-    "forks_count": 1503
+    "stargazers_count": 16643,
+    "open_issues_count": 192,
+    "forks_count": 1507
   },
   {
     "full_name": "raphamorim/rio",
-    "stargazers_count": 7795,
-    "open_issues_count": 359,
-    "forks_count": 398
+    "stargazers_count": 7809,
+    "open_issues_count": 367,
+    "forks_count": 399
   },
   {
     "full_name": "OliveTin/OliveTin",
-    "stargazers_count": 3903,
-    "open_issues_count": 12,
+    "stargazers_count": 3910,
+    "open_issues_count": 13,
     "forks_count": 152
   },
   {
     "full_name": "TechnitiumSoftware/DnsServer",
-    "stargazers_count": 10517,
+    "stargazers_count": 10553,
     "open_issues_count": 209,
-    "forks_count": 834
+    "forks_count": 833
   },
   {
     "full_name": "osmocom/pysim",
-    "stargazers_count": 626,
+    "stargazers_count": 629,
     "open_issues_count": 1,
     "forks_count": 195
   },
   {
     "full_name": "fgsect/scat",
-    "stargazers_count": 546,
-    "open_issues_count": 11,
+    "stargazers_count": 550,
+    "open_issues_count": 12,
     "forks_count": 142
   },
   {
     "full_name": "topjohnwu/Magisk",
-    "stargazers_count": 64530,
-    "open_issues_count": 64,
-    "forks_count": 19659
+    "stargazers_count": 64624,
+    "open_issues_count": 73,
+    "forks_count": 19726
   },
   {
     "full_name": "Foundry376/Mailspring",
     "stargazers_count": 18058,
-    "open_issues_count": 20,
-    "forks_count": 1077
+    "open_issues_count": 16,
+    "forks_count": 1084
   },
   {
     "full_name": "seemoo-lab/CellGuard",
-    "stargazers_count": 447,
+    "stargazers_count": 448,
     "open_issues_count": 2,
     "forks_count": 45
   },
@@ -117,7 +117,7 @@
     "full_name": "iusmac/RevampedFMRadio",
     "stargazers_count": 105,
     "open_issues_count": 8,
-    "forks_count": 42
+    "forks_count": 43
   },
   {
     "full_name": "HandsomeMod/HandsomeMod",
@@ -127,20 +127,20 @@
   },
   {
     "full_name": "P1sec/QCSuper",
-    "stargazers_count": 1687,
+    "stargazers_count": 1689,
     "open_issues_count": 120,
     "forks_count": 291
   },
   {
     "full_name": "apple/container",
-    "stargazers_count": 52236,
-    "open_issues_count": 651,
-    "forks_count": 1855
+    "stargazers_count": 52259,
+    "open_issues_count": 662,
+    "forks_count": 1860
   },
   {
     "full_name": "RightNow-AI/openfang",
-    "stargazers_count": 18307,
-    "open_issues_count": 140,
+    "stargazers_count": 18312,
+    "open_issues_count": 143,
     "forks_count": 2282
   },
   {
@@ -151,9 +151,9 @@
   },
   {
     "full_name": "signerless/llm-checker",
-    "stargazers_count": 3082,
+    "stargazers_count": 3085,
     "open_issues_count": 2,
-    "forks_count": 201
+    "forks_count": 200
   },
   {
     "full_name": "tdcolvin/NetworkTypeDetector",
@@ -163,9 +163,9 @@
   },
   {
     "full_name": "zamojski/TowerCollector",
-    "stargazers_count": 358,
+    "stargazers_count": 357,
     "open_issues_count": 49,
-    "forks_count": 46
+    "forks_count": 47
   },
   {
     "full_name": "nushell/nu_scripts",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "tw93/Mole",
-    "stargazers_count": 77138,
-    "open_issues_count": 4,
-    "forks_count": 2800
+    "stargazers_count": 77561,
+    "open_issues_count": 1,
+    "forks_count": 2827
   }
 ]
